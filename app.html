@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FINSMART</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="auth" hidden><div class="card auth-box">
+<a class="logo" href="index.html"><i data-lucide="landmark"></i>FINSMART</a>
+<div class="tabs"><button data-mode="login" class="on">Log in</button><button data-mode="register">Create account</button></div>
+<form id="authForm" novalidate>
+<label id="nameF" hidden>Full name<input name="name" autocomplete="name"></label>
+<label>Email<input name="email" type="email" autocomplete="email"></label>
+<label class="pw">Password<input name="password" type="password" autocomplete="current-password"><button type="button" id="eye" aria-label="Show password"><i data-lucide="eye"></i></button></label>
+<div class="err" id="authErr" role="alert"></div>
+<button class="btn gold-bg" style="width:100%" id="authBtn">Log in</button>
+<p class="muted" style="font-size:.8rem;margin-top:.9rem">Your data is stored privately in this browser on this device only.</p></form></div></div>
+
+<div id="shell">
+<aside class="side" id="side"><div class="logo"><i data-lucide="landmark"></i>FINSMART</div>
+<a href="#dashboard" data-r="dashboard"><i data-lucide="layout-dashboard"></i>Dashboard</a>
+<a href="#transactions" data-r="transactions"><i data-lucide="arrow-left-right"></i>Transactions</a>
+<a href="#budgets" data-r="budgets"><i data-lucide="wallet"></i>Budgets</a>
+<a href="#goals" data-r="goals"><i data-lucide="target"></i>Savings goals</a>
+<a href="#analytics" data-r="analytics"><i data-lucide="chart-pie"></i>Analytics</a>
+<a href="#settings" data-r="settings"><i data-lucide="settings"></i>Settings</a>
+<div class="sp"></div><a href="#" id="logout"><i data-lucide="log-out"></i>Log out</a></aside>
+<header class="top"><button class="icon-btn" id="burger" aria-label="Menu"><i data-lucide="menu"></i></button><span class="muted" id="hello"></span>
+<div class="r"><div style="position:relative"><button class="icon-btn" id="bell" aria-label="Notifications"><i data-lucide="bell"></i><span class="badge" id="bellN" hidden>0</span></button><div class="pop" id="pop"></div></div><div class="avatar" id="avatar"></div></div></header>
+<main id="view"></main></div>
+<div class="modal" id="modal"><div class="card"><div class="row"><h3 id="mTitle"></h3><button class="icon-btn" id="mClose" aria-label="Close"><i data-lucide="x"></i></button></div><form id="mForm" novalidate></form></div></div>
+<div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="local-api.js"></script>
+<script src="app.js"></script></body></html>

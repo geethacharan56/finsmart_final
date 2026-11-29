@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FINSMART – Master Your Money. Build Your Future.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.nav{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 5vw;border-bottom:1px solid var(--bd)}
+.nav nav{display:flex;gap:1.5rem;align-items:center}.nav nav a.l{color:var(--tx2)}.nav nav a.l:hover{color:var(--gold)}
+.hero{padding:6rem 5vw 3rem;max-width:980px;margin:auto}
+.hero h1{font-size:clamp(2.4rem,6vw,4.6rem)}.hero p{color:var(--tx2);font-size:1.15rem;max-width:620px;margin:1.4rem 0 2rem}
+.hero .cta{display:flex;gap:.8rem;flex-wrap:wrap}
+section{padding:3rem 5vw;max-width:1200px;margin:auto}
+.feat i,.feat svg{color:var(--gold);margin-bottom:.8rem}.feat p{color:var(--tx2);font-size:.92rem}
+.demo-tag{display:inline-block;border:1px solid var(--bd);color:var(--tx2);font-size:.78rem;padding:.2rem .6rem;border-radius:20px;margin-bottom:1rem}
+.bars{display:flex;align-items:flex-end;gap:.6rem;height:160px}.bars div{flex:1;background:var(--gold);border-radius:4px 4px 0 0;opacity:.85}
+footer{border-top:1px solid var(--bd);padding:2rem 5vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;color:var(--tx2)}
+footer a:hover{color:var(--gold)}.soc{display:flex;gap:1rem}
+@media(max-width:640px){.nav nav a.l{display:none}}
+</style></head><body>
+<header class="nav"><a class="logo" href="./"><i data-lucide="landmark"></i>FINSMART</a>
+<nav><a class="l" href="#features">Features</a><a class="l" href="#preview">Preview</a><a class="btn sm" href="app.html#login">Log in</a><a class="btn sm gold-bg" href="app.html#register">Get started</a></nav></header>
+<div class="hero"><h1>Master Your Money.<br><span class="gold">Build Your Future.</span></h1>
+<p>FINSMART tracks every rupee, dollar or pound you earn and spend, keeps your budgets honest, and shows how close you are to the goals that matter.</p>
+<div class="cta"><a class="btn gold-bg" href="app.html#register">Get started</a><a class="btn" href="app.html#login">Log in</a></div></div>
+<section id="features"><div class="grid g4">
+<div class="card feat"><i data-lucide="arrow-left-right"></i><h3>Transactions</h3><p>Add, edit, search and filter income and expenses.</p></div>
+<div class="card feat"><i data-lucide="wallet"></i><h3>Budgets</h3><p>Set monthly category limits and get warned before you overspend.</p></div>
+<div class="card feat"><i data-lucide="target"></i><h3>Savings goals</h3><p>Record contributions and watch progress fill in.</p></div>
+<div class="card feat"><i data-lucide="chart-pie"></i><h3>Reports</h3><p>Weekly, monthly and yearly views of where your money goes.</p></div></div></section>
+<section id="preview"><span class="demo-tag">Sample data – not a real account</span>
+<div class="grid g2"><div class="card"><h3>Income vs expenses (sample)</h3><div class="bars"><div style="height:55%"></div><div style="height:70%"></div><div style="height:48%"></div><div style="height:82%"></div><div style="height:64%"></div><div style="height:90%"></div></div></div>
+<div class="card"><h3>Sample summary</h3><p class="muted">Balance</p><b class="gold" style="font-size:2rem">₹1,84,250</b><div class="bar"><i style="width:68%"></i></div><p class="muted">Emergency fund: 68% of target</p></div></div></section>
+<footer><span>© FINSMART · hello@finsmart.example</span><div class="soc"><a href="#" aria-label="X"><i data-lucide="twitter"></i></a><a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a><a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script>lucide.createIcons()</script></body></html>

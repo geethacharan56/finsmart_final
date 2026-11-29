@@ -1,7 +1,7 @@
 # FINSMART – static (GitHub Pages) edition
 
 Pure HTML/CSS/JS. No Node, no MongoDB, no build step, no `node_modules`.
-
+# NETLIFY _ LIVELINK _ https://finsmart-geethu.netlify.app/
 ## Files
 | File | Purpose |
 |---|---|

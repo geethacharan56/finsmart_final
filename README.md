@@ -1,3 +1,122 @@
+-> FinSmart – Personal Finance Management System
+
+FinSmart is a personal finance management web application designed to help users manage their finances efficiently. It allows users to track income, monitor expenses, manage transactions, and understand their financial activities through a simple and user-friendly interface.
+
+-> Features
+
+- User Authentication and Login
+- Personal Finance Dashboard
+- Income Tracking
+- Expense Management
+- Transaction History
+- Financial Summary
+- REST API Integration
+- Backend API Testing using Postman
+- Responsive User Interface
+
+-> Tech Stack
+
+Frontend
+
+- HTML
+- CSS
+- JavaScript
+
+Backend
+
+- Node.js
+- Express.js
+
+Database
+
+- MongoDB
+
+API Testing
+
+- Postman
+
+Deployment
+
+- Render
+
+-> Project Structure
+
+FinSmart/
+├── frontend/
+├── backend/
+├── README.md
+└── package.json
+
+-> API Testing
+
+The backend REST APIs are tested using Postman to verify their functionality and response handling.
+
+Testing includes:
+
+- GET – Retrieve financial data
+- POST – Create new records
+- PUT – Update existing records
+- DELETE – Remove records
+- HTTP status code verification
+- JSON response validation
+
+-> Installation and Setup
+
+1. Clone the Repository
+
+git clone YOUR_GITHUB_REPOSITORY_URL
+
+2. Navigate to the Project
+
+cd FinSmart
+
+3. Install Backend Dependencies
+
+cd backend
+npm install
+
+4. Configure Environment Variables
+
+Create a ".env" file and configure your MongoDB connection string and required environment variables.
+
+5. Start the Backend
+
+npm start
+
+6. Run the Frontend
+
+Open the frontend using your preferred local development server.
+
+->API Testing with Postman
+
+The APIs are tested using Postman to ensure successful communication between the frontend and backend.
+
+Example endpoint:
+
+GET /api/transactions
+
+Expected result: A successful HTTP response containing transaction data in JSON format.
+-> Project Objective
+
+The main objective of FinSmart is to provide an easy and efficient way to monitor personal finances, organize transactions, and gain better control over income and expenses.
+
+->Future Enhancements
+
+- Budget Planning
+- Financial Analytics and Charts
+- Monthly Expense Reports
+- Savings Goals
+- Notifications and Alerts
+
+-> Author
+
+Your Name
+
+GitHub: geethacharan56
+
+📄 License
+
+This project is developed for educational and personal portfolio purposes.
 # FINSMART – static (GitHub Pages) edition
 
 Pure HTML/CSS/JS. No Node, no MongoDB, no build step, no `node_modules`.

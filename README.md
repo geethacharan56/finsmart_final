@@ -25,3 +25,5 @@ Pure HTML/CSS/JS. No Node, no MongoDB, no build step, no `node_modules`.
 
 ## Run locally
 Any static server works: `python3 -m http.server 8000` then open http://localhost:8000
+<img width="1911" height="970" alt="Screenshot 2026-12-06 123809" src="https://github.com/user-attachments/assets/485ade15-4dde-459d-9a53-eb94559e8912" />
+<img width="1919" height="980" alt="Screenshot 2026-12-06 124641" src="https://github.com/user-attachments/assets/5c5d6fc5-173d-46b3-9dd8-18c58ec23a69" />
